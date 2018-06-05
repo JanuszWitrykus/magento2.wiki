@@ -1,0 +1,2 @@
+Welcome to the magento2 wiki!
+Test
